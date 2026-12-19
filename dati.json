@@ -1,46 +1,46 @@
 {
- "at": "2026-12-17T21:35:48Z",
+ "at": "2026-12-18T21:34:52Z",
  "ok": true,
  "analysed": 788,
- "maybe": 26,
- "nights": 2,
+ "maybe": 22,
+ "nights": 3,
  "goal": 3,
  "step": "Piano: A1",
  "items": [
   {
    "name": "IG Group",
    "ticker": "IGG.L",
-   "discount": 37,
-   "ret": 1.8,
-   "etf": 0.7
+   "discount": 35,
+   "ret": 5.0,
+   "etf": 2.4
   },
   {
    "name": "Arch Capital",
    "ticker": "ACGL",
    "discount": 31,
-   "ret": -6.4,
-   "etf": -2.9
-  },
-  {
-   "name": "Mapfre",
-   "ticker": "MAP.MC",
-   "discount": 31,
-   "ret": -9.1,
-   "etf": -2.9
+   "ret": -5.4,
+   "etf": -1.2
   },
   {
    "name": "NatWest",
    "ticker": "NWG.L",
-   "discount": 30,
-   "ret": -4.4,
-   "etf": -2.9
+   "discount": 29,
+   "ret": -3.0,
+   "etf": -1.2
+  },
+  {
+   "name": "Mapfre",
+   "ticker": "MAP.MC",
+   "discount": 29,
+   "ret": -7.8,
+   "etf": -1.2
   },
   {
    "name": "Lloyds",
    "ticker": "LLOY.L",
-   "discount": 20,
-   "ret": -4.0,
-   "etf": -0.4
+   "discount": 18,
+   "ret": -1.7,
+   "etf": 1.3
   }
  ]
 }
