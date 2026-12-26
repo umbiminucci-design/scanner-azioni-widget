@@ -1,8 +1,8 @@
 {
- "at": "2026-12-22T21:34:13Z",
+ "at": "2026-12-24T21:34:09Z",
  "ok": true,
- "analysed": 787,
- "maybe": 41,
+ "analysed": 788,
+ "maybe": 40,
  "nights": 3,
  "goal": 3,
  "step": "Piano: A1",
@@ -10,9 +10,9 @@
   {
    "name": "Moncler",
    "ticker": "MONC.MI",
-   "discount": 38,
-   "ret": -0.3,
-   "etf": -0.3
+   "discount": 37,
+   "ret": 0.3,
+   "etf": 0.3
   }
  ]
 }
